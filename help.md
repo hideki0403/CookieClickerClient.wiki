@@ -6,7 +6,7 @@
 ソフトが起動した時にウィンドウをタスクバーに格納した状態にします。
 ### DiscordRPCを無効化する
 DiscordRPCを無効化します。
-(DiscordRPCはゲームの詳細をDiscordのステータスに表示できる機能です)
+(DiscordRPCはゲームの詳細をDiscordのステータスに表示できる機能です)  
 ![](https://files-uploader.xzy.pw/upload/20190502182333_6c654a4771.PNG)
 ## ▶詳細設定
 ### データを外部保存する
