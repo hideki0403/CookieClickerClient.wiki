@@ -1,10 +1,10 @@
-バージョン指定は<code>cookie-clicker/resources/app/package.json</code>で指定してください。
+バージョンは<code>cookie-clicker/resources/app/package.json</code>で指定してください。
 
 ビルドは<code>cookie-clicker/dev</code>に移動して<code>node packager</code>を実行してください。  
 
 その時にエラーが出た場合は<code>cookie-clicker</code>ディレクトリに<code>packaged</code>フォルダを作成・<code>packaged</code>ディレクトリ内に<code>installers</code>フォルダを作成してからもう一度やり直してください。 
 
-成果物は`cookie-clicker/packaged/*.*.*`に作成されます。  
+成果物は<code>cookie-clicker/packaged/*.*.*</code>に作成されます。  
  
  [ディレクトリ構成]
  cookie-clicker ━┳━ dev ━━━ node_modules ━━━ [modules]
